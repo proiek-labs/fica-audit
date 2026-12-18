@@ -104,6 +104,7 @@ export function downloadXlsxWorkpaper(result: FicaCalculationResult, filename?: 
 
   // Tab 3: Sec_45Bc_Journal_Entry
   const jeRows = [
+    ["Illustrative Workpaper Mapping Only: Mechanical formatting aids for licensed tax professionals — not tax return preparation or a substantive tax determination. Your CPA must independently verify all entries.", "", ""],
     ["IRC § 45B(c) Income Tax Return Deduction Reduction Memo", "", ""],
     ["Authority", "IRC § 45B(c) — No deduction is allowed for any amount taken into account in determining the § 45B credit.", ""],
     ["Tax Year", params.taxYear, ""],

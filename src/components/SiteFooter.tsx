@@ -54,6 +54,22 @@ export function SiteFooter() {
                 i4bc.com Hub
               </a>
               <a
+                href="https://i4bc.com/privacy"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-slate-900 hover:underline"
+              >
+                Privacy Policy
+              </a>
+              <a
+                href="https://i4bc.com/terms"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-slate-900 hover:underline"
+              >
+                Terms of Service
+              </a>
+              <a
                 href="mailto:support@i4bc.com"
                 className="hover:text-slate-900 hover:underline"
               >
@@ -71,6 +87,10 @@ export function SiteFooter() {
           ($5.15/hr, $7.25/hr, OASDI wage base caps, and FICA rates) are user-editable. Consult a
           qualified CPA or tax professional before filing IRS Form 8846, Form 3800, or amended
           returns.
+          <br />
+          <span className="mt-1 inline-block">
+            Square, Gusto, ADP, Toast, Microsoft Excel, and IRS are trademarks or names of their respective owners/agencies; I4BC FICA Audit is an independent tool operated by Proiek LLC and is not affiliated with, endorsed by, or sponsored by any of these entities.
+          </span>
         </div>
       </div>
     </footer>

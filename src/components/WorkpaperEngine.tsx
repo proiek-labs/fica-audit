@@ -406,6 +406,9 @@ Software Notes:
 
         {/* Expandable Anti-PTIN Statutory Assumptions & Parameters */}
         <div className="mt-4 border-t border-slate-100 pt-3">
+          <p className="mb-2 text-[11px] text-slate-600">
+            Default statutory inputs (including projected 2027 OASDI cap) are illustrative reference values only. Expand &lsquo;Editable CPA Overrides&rsquo; below to verify or override every rate against official IRS/SSA publications before exporting.
+          </p>
           <button
             type="button"
             onClick={() => setAssumptionsOpen(!assumptionsOpen)}
@@ -764,7 +767,7 @@ Software Notes:
                   className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-700 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-emerald-800"
                 >
                   <Download className="h-3.5 w-3.5" />
-                  Download Audit-Ready .xlsx Workpaper
+                  Download Structured 4-Tab .xlsx Workbook for CPA Review
                 </button>
                 <button
                   type="button"
@@ -895,6 +898,9 @@ Software Notes:
 
             {/* IRC § 45B(c) Journal Entry Memo */}
             <div className="mt-4 rounded-lg border border-slate-200 bg-slate-50 p-4">
+              <p className="mb-2 text-[11px] font-medium text-amber-800">
+                Illustrative Workpaper Mapping Only: Mechanical formatting aids for licensed tax professionals — not tax return preparation or a substantive tax determination. Your CPA must independently verify all entries.
+              </p>
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="text-xs font-semibold text-slate-900">
                   IRC § 45B(c) Wage / FICA Deduction Adjustment Memo (UltraTax, Drake, Lacerte, ProConnect)

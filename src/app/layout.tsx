@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     template: "%s | Form 8846 Workpaper Engine",
   },
   description:
-    "100% client-side IRS Form 8846 FICA Tip Credit calculator and audit-ready Excel workpaper generator for Restaurants ($5.15/hr) and Beauty Salons ($7.25/hr).",
+    "100% client-side IRS Form 8846 FICA Tip Credit calculator and structured 4-tab arithmetic reconciliation workbook (.xlsx) for CPA review for Restaurants ($5.15/hr) and Beauty Salons ($7.25/hr).",
   robots: {
     index: true,
     follow: true,
